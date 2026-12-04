@@ -1,21 +1,24 @@
-MIT License
+Motekar OS - ketentuan pemakaian berkas rilis
+Hak Cipta (c) 2026 Dadan Setia. Semua hak dilindungi.
+Copyright (c) 2026 Dadan Setia. All rights reserved.
 
-Copyright (c) 2026 Dadan Setia
+Anda boleh mengunduh, memasang, dan menjalankan berkas rilis Motekar OS, serta
+membagikannya kepada orang lain, selama:
+- gratis;
+- berkasnya apa adanya, tidak diubah dan tidak diganti nama produknya; dan
+- berkas lisensi ini tetap disertakan, beserta berkas source dan lisensi komponen
+  dari halaman rilis yang sama (atau tautan ke halaman itu).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Untuk bagian buatan Motekar, tanpa izin tertulis dilarang menjual, mengubah, atau
+membongkarnya, kecuali sejauh diizinkan hukum yang berlaku atau diwajibkan lisensi
+komponen pihak ketiga (misalnya hak menurut LGPL untuk mengganti pustaka dan
+menelusuri hasil penggantian itu).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Motekar OS memuat komponen sumber terbuka (antara lain kernel Linux, GRUB, glibc,
+GTK, dan WebKitGTK). Komponen itu tunduk pada lisensinya masing-masing, dan
+ketentuan di atas tidak membatasinya. Daftar lisensi dan source code komponen yang
+mewajibkannya disertakan sebagai berkas pada halaman rilis yang sama.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Perangkat lunak ini disediakan apa adanya, tanpa jaminan apa pun. Sejauh diizinkan
+hukum, pemegang hak cipta tidak bertanggung jawab atas kerugian, termasuk hilangnya
+data, yang timbul dari pemakaiannya.
