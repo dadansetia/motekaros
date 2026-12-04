@@ -2,13 +2,16 @@
 
 **Sistem siap pakai untuk mini PC di tempat usaha.** Nyalakan, desktop langsung tampil tanpa login. Aplikasi dipasang lewat Motekar Launcher.
 
-> **Status: dalam pengembangan.** Belum ada rilis yang bisa diunduh, dan baru diuji di mesin virtual, belum di komputer asli.
+> **Status: dalam pengembangan.** Rilis percobaan **0.0.2** bisa [diunduh](https://github.com/dadansetia/motekaros/releases/latest). Baru terbukti jalan di mesin virtual, belum di komputer asli; jangan dipakai untuk pekerjaan penting.
 
 ## Yang sudah dibuat
 
 - **Desktop sederhana**: taskbar, menu, dan ikon aplikasi
 - **Motekar Launcher** untuk memasang aplikasi (perlu akun Motekar). Aplikasi yang sudah terpasang dirancang tetap bisa dibuka tanpa internet
 - **Berkas**: folder pengguna dan flashdisk
+- **Dialog Buka dan Simpan** untuk aplikasi
+- **Ikon, huruf, dan emoji** untuk banyak aksara, termasuk Sunda dan Jawa
+- **Brankas sandi** untuk menyimpan sesi dan sandi aplikasi
 - **Pengaturan**: pembaruan sistem dan jaringan kabel (otomatis atau IP manual)
 - **Volume suara** dari taskbar
 - **Update bertanda tangan** dengan dua slot sistem: bila versi baru gagal menyala, mesin kembali ke versi sebelumnya
@@ -16,29 +19,30 @@
 
 ## Belum didukung
 
-- Wi-Fi
+- Wi-Fi dan Bluetooth
 - Akselerasi grafis (tampilan digambar prosesor)
 - Printer
+- Video dan audio di halaman web
 
 ## Perkiraan spesifikasi
 
-Masih berupa sasaran dan belum diuji di perangkat asli.
+Masih berupa perkiraan dan belum terbukti di perangkat asli.
 
 | Komponen | Minimal | Disarankan |
 |---|---|---|
 | Prosesor | 64-bit (x86_64), 2 inti | 4 inti |
 | RAM | 2 GB | 4 GB |
-| Penyimpanan | SSD 8 GB | SSD 32 GB atau lebih |
-| Boot | UEFI, Secure Boot dimatikan | |
-| Jaringan | Kabel LAN | |
+| Penyimpanan | SSD atau eMMC 16 GB (8 GB sampai 0.0.2) | SSD 32 GB atau lebih |
+| Boot | UEFI, Secure Boot dimatikan. BIOS 32-bit didukung sejak 0.0.2 (teruji di mesin virtual) | UEFI 64-bit |
+| Jaringan | Port LAN, atau adaptor USB ke LAN (Realtek, ASIX) | |
 
 ## Unduhan
 
-File rilis nantinya tersedia di halaman [Releases](https://github.com/dadansetia/motekaros/releases).
+File rilis ada di halaman [Releases](https://github.com/dadansetia/motekaros/releases). Untuk memasang, ambil yang terbaru.
 
 | Berkas | Untuk |
 |---|---|
-| `motekaros-VERSI-x86_64-installer.img.xz` | Memasang pertama kali lewat USB |
+| `motekaros-VERSI-x86_64-installer.img.xz` | **Memasang pertama kali lewat USB** |
 | `motekaros-VERSI-x86_64-update.raucb` | Update mesin yang sudah terpasang (diambil sendiri oleh mesin) |
 | `motekaros-VERSI-x86_64-sumber.tar` | Source code dan lisensi komponen sumber terbuka |
 | `latest.txt` | Nomor versi terbaru |
@@ -48,7 +52,7 @@ File rilis nantinya tersedia di halaman [Releases](https://github.com/dadansetia
 
 **Semua isi disk komputer tujuan akan dihapus.** Cadangkan dulu data yang penting.
 
-1. Unduh berkas `installer.img.xz`, lalu tulis ke USB (minimal 4 GB) dengan Rufus atau balenaEtcher.
+1. Unduh berkas `installer.img.xz`, lalu tulis ke USB (minimal 4 GB): di Windows dengan Rufus atau balenaEtcher, di Linux dengan GNOME Disks atau balenaEtcher.
 2. Di komputer tujuan, matikan Secure Boot dan nyalakan dari USB (mode UEFI).
 3. Pilih nomor disk tujuan, lalu ketik `HAPUS`.
 4. Buat sandi admin untuk komputer itu (minimal 8 huruf). Bila dikosongkan, akun admin dikunci.
