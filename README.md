@@ -19,7 +19,7 @@
 
 ## Belum didukung
 
-- Wi-Fi dan Bluetooth
+- Menyambung ke Wi-Fi (driver sudah ada sejak 0.1.0, layar pilih jaringannya belum) dan Bluetooth
 - Akselerasi grafis (tampilan digambar prosesor)
 - Printer
 - Video dan audio di halaman web
@@ -44,7 +44,7 @@ File rilis ada di halaman [Releases](https://github.com/dadansetia/motekaros/rel
 |---|---|
 | `motekaros-VERSI-x86_64-installer.img.xz` | **Memasang pertama kali lewat USB** |
 | `motekaros-VERSI-x86_64-update.raucb` | Update mesin yang sudah terpasang (diambil sendiri oleh mesin) |
-| `motekaros-VERSI-x86_64-sumber.tar` | Source code dan lisensi komponen sumber terbuka |
+| `motekaros-VERSI-x86_64-source.tar` | Source code dan lisensi komponen sumber terbuka |
 | `latest.txt` | Nomor versi terbaru |
 | `SHA256SUMS` | Memeriksa unduhan |
 
